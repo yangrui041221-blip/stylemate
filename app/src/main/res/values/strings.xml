@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StyleMate</string>
+    <string name="app_subtitle">Wardrobe &amp; Daily Outfit Planner</string>
+
+    <string name="nav_today">Today</string>
+    <string name="nav_wardrobe">Wardrobe</string>
+    <string name="nav_planner">Trip &amp; Plan</string>
+    <string name="nav_saved">Saved &amp; Stats</string>
+    <string name="nav_mix">Custom Outfit Builder</string>
+    <string name="nav_settings">Reminder &amp; Preferences</string>
+    <string name="nav_about">About StyleMate</string>
+
+    <string name="drawer_open">Open navigation drawer</string>
+    <string name="drawer_close">Close navigation drawer</string>
+
+    <string name="weather_refresh">Refresh</string>
+    <string name="weather_gps">Use GPS</string>
+    <string name="weather_manual_toggle">Manual</string>
+    <string name="weather_rain_label">Rainy</string>
+    <string name="weather_loading">Checking weather...</string>
+    <string name="indoor_ac_label">Classroom AC Layering (Block O / Library)</string>
+
+    <string name="occasion_commute">Commute</string>
+    <string name="occasion_everyday">Everyday</string>
+    <string name="occasion_weekend">Weekend</string>
+    <string name="occasion_date">Date</string>
+    <string name="occasion_travel">Travel</string>
+    <string name="occasion_sport">Sport</string>
+
+    <string name="action_wear_today">Wear Today</string>
+    <string name="action_save">Save</string>
+    <string name="action_saved">Saved</string>
+    <string name="action_like">Like</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+
+    <string name="wardrobe_search_hint">Search by name, color, tag, or fabric...</string>
+    <string name="wardrobe_empty">No garments match this filter yet. Tap + to add one.</string>
+    <string name="add_garment_title">Add Garment</string>
+    <string name="garment_detail_title">Garment Details</string>
+    <string name="mix_outfit_title">Build Custom Outfit</string>
+    <string name="settings_title">Reminder &amp; Preferences</string>
+
+    <string name="tab_saved_looks">Saved Looks</string>
+    <string name="tab_wear_stats">Stats &amp; History</string>
+    <string name="saved_empty">No saved outfits yet. Save a look from Today or build your own.</string>
+    <string name="history_empty">No wear logs recorded yet. Tap "Wear Today" on any outfit.</string>
+
+    <string name="notif_channel_name">Daily Outfit Reminder</string>
+    <string name="notif_channel_desc">Morning weather and outfit suggestion from StyleMate</string>
+    <string name="notif_title_prefix">Today\'s Look</string>
+
+    <string name="about_message">StyleMate v1.1\n\nCS210 Mobile Application Development Final Project (Group 6).\n\nFeatures local SQLite wardrobe management, rule-based outfit scoring, classroom AC layering mode, dorm laundry basket filtering, 3-day non-repeating forecast planner, interactive trip packing checklist, custom outfit mixing, and daily reminder notifications.\n\nWeather data: Open-Meteo (open-meteo.com).</string>
+
+    <string-array name="trip_presets">
+        <item>2-Day Zhuhai / HK Weekend</item>
+        <item>3-Day Rainy Campus / Trip</item>
+        <item>Gym &amp; Campus Class Bag</item>
+    </string-array>
+
+    <string-array name="garment_categories">
+        <item>TOP</item>
+        <item>BOTTOM</item>
+        <item>OUTERWEAR</item>
+        <item>DRESS</item>
+        <item>SHOES</item>
+        <item>ACCESSORY</item>
+    </string-array>
+
+    <string-array name="garment_seasons">
+        <item>SPRING</item>
+        <item>SUMMER</item>
+        <item>AUTUMN</item>
+        <item>WINTER</item>
+        <item>ALL_SEASON</item>
+    </string-array>
+
+    <string-array name="garment_colors">
+        <item>Black</item>
+        <item>White</item>
+        <item>Cream</item>
+        <item>Beige</item>
+        <item>Sand</item>
+        <item>Charcoal</item>
+        <item>Gray</item>
+        <item>Navy</item>
+        <item>Blue</item>
+        <item>Brown</item>
+        <item>Camel</item>
+        <item>Burgundy</item>
+        <item>Red</item>
+        <item>Olive</item>
+        <item>Sage</item>
+        <item>Green</item>
+        <item>Pink</item>
+        <item>Silver</item>
+        <item>Gold</item>
+    </string-array>
+
+    <string-array name="outfit_occasions">
+        <item>COMMUTE</item>
+        <item>EVERYDAY</item>
+        <item>WEEKEND</item>
+        <item>DATE</item>
+        <item>TRAVEL</item>
+        <item>SPORT</item>
+    </string-array>
+</resources>
