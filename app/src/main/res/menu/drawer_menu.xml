@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/drawer_today"
+            android:icon="@drawable/ic_nav_today"
+            android:title="@string/nav_today" />
+        <item
+            android:id="@+id/drawer_wardrobe"
+            android:icon="@drawable/ic_nav_wardrobe"
+            android:title="@string/nav_wardrobe" />
+        <item
+            android:id="@+id/drawer_planner"
+            android:icon="@drawable/ic_nav_planner"
+            android:title="@string/nav_planner" />
+        <item
+            android:id="@+id/drawer_saved"
+            android:icon="@drawable/ic_nav_saved"
+            android:title="@string/nav_saved" />
+    </group>
+
+    <item android:title="Tools">
+        <menu>
+            <item
+                android:id="@+id/drawer_mix"
+                android:icon="@drawable/ic_nav_mix"
+                android:title="@string/nav_mix" />
+            <item
+                android:id="@+id/drawer_settings"
+                android:icon="@drawable/ic_nav_settings"
+                android:title="@string/nav_settings" />
+            <item
+                android:id="@+id/drawer_about"
+                android:icon="@drawable/ic_nav_about"
+                android:title="@string/nav_about" />
+        </menu>
+    </item>
+</menu>
