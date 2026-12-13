@@ -1,7 +1,8 @@
 # StyleMate (Android)
 
 **CS210 Mobile Application Development — Final Group Project (Group 6)**  
-Members: Yang Rui (`1230035639`), Peng Ranjun (`1230024861`)
+Members: Yang Rui (`1230035639`), Peng Ranjun (`1230024861`)  
+**Demo Video & Installable APK**: [GitHub Release v1.1](https://github.com/yangrui041221-blip/stylemate/releases/tag/v1.1)
 
 StyleMate is a native Android wardrobe manager and daily outfit recommendation app built in Java with Android Studio. It helps students organize their clothes locally in SQLite and choose practical outfits for Macao's changing weather and different daily occasions.
 
